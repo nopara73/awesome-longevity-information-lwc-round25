@@ -80,6 +80,8 @@ If we’re doing this right, books should be of last resort because summarized c
 
 Be open-minded in this category. Example: maybe, in the future, a VR game could teach us how to act in life threatening situations. 
 
+- [Longevity World Cup](https://longevityworldcup.com/) - Open-source platform presenting biological-age calculators, athlete profiles, and public leaderboards for comparing PhenoAge and Bortz-age results.
+
 
 ## Contribute
 
